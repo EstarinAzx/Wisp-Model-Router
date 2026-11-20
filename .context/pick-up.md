@@ -1,13 +1,13 @@
 ---
 type: pick-up
 project: wisp
-updated: 2026-11-20
+updated: 2026-11-21
 tags: [context, pick-up]
 ---
 
 # Pick up
 
-Wisp 2.3.2 and companion 1.14.15 are released, installed and verified. The full Claude alias picker is restored by default; exact budgets are opt-in. Read [[active-work]] for source, review budgets, installation receipts and verification limits. No active work is assigned.
+Resume the Antigravity 429 investigation in [[active-work]]. Wisp 2.3.3 and companion 1.14.16 are installed. The retry fix is complete; Claude Code generation through the existing Antigravity route remains unresolved. The baton points to the unsent support draft and the evidence needed next.
 
 ## Related
 
