@@ -9,7 +9,7 @@ tags: [context, gotcha, antigravity, testing]
 
 ## The trap
 
-`.context/` rightly insists that a green suite does not prove a Provider works — #189 shipped 971/971 over a
+`docs/context-vault/` rightly insists that a green suite does not prove a Provider works — #189 shipped 971/971 over a
 retyped CRLF fixture and answered EMPTY at 200. The **converse** trap is the one #191 hit twice in one run,
 and it is more expensive, because a live failure reads as authoritative:
 

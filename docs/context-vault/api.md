@@ -14,7 +14,7 @@ Native chat uses the Antigravity stream for ordinary supported text models. Argo
 authenticated text/tool replay for classic Copilot and Local on VS Code1.145.3+; Local needs a new chat
 after extension reload or cache eviction. Images/unqualified IDs and Antigravity Inquire remain refused.
 `wisp.codexContextWindows` is a machine/user-scoped map of exact
-Codex IDs to requested total budgets, bounded by account metadata. [Current behavior and limits](../docs/vscode-provider-parity.md)
+Codex IDs to requested total budgets, bounded by account metadata. [Current behavior and limits](../vscode-provider-parity.md)
 supersedes the historical descriptions below for these changed surfaces. [[active-work]] records the tested revision.
 
 ## Native Codex surface (2.1.5)

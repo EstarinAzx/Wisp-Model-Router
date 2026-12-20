@@ -7,7 +7,7 @@ tags: [context, gotcha, git, relay, release]
 
 # A ticket branch cut from an unpushed main sweeps those commits into its squash-merge
 
-Local `main` and `origin/main` are not the same thing, and on this repo they drift regularly: `.context/`
+Local `main` and `origin/main` are not the same thing, and on this repo they drift regularly: `docs/context-vault/`
 commits go to main and **are frequently not pushed** (the ticket-loop's step 8 says "do not push unless the
 repo convention says to"), and out-of-band fixes land locally too. So a session can open with a `main` that
 is several commits ahead of the remote and looks, from `git log`, exactly like a synced one.

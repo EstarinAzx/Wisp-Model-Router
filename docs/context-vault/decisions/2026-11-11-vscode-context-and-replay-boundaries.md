@@ -24,7 +24,7 @@ restores that path. This avoids new disk persistence, at the cost of a new Local
 eviction. Copilot summary/pruning can also remove required state, which fails clearly instead of
 inventing signatures. Image input/output for Argon and other unqualified IDs remain refused.
 
-[Behavior, rationale and checks](../../docs/vscode-provider-parity.md) is the durable implementation
+[Behavior, rationale and checks](../../vscode-provider-parity.md) is the durable implementation
 reference. These limits are reversible through a scoped follow-up with the missing protocol evidence;
 synthetic/source qualification does not establish live service entitlement or seamless compaction.
 

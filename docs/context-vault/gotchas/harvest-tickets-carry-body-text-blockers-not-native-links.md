@@ -26,7 +26,7 @@ at the time. An empty `blockedBy` reads exactly like "unblocked, go ahead".
 it — the label is right, the query said clear, and the work looks doable until it collides.
 
 **What to do.** Read the ticket **body's** `## Blocked by` section and check those issue numbers'
-states. `.context/active-work.md` keeps the same edges in its queue table; cross-check against it.
+states. `docs/context-vault/active-work.md` keeps the same edges in its queue table; cross-check against it.
 Treat an empty `blockedBy` as *no information*, never as *no blockers*.
 
 Observed on relay leg 5 (2026-07-29) while picking after #169: #170, #171, #172 and #173 all

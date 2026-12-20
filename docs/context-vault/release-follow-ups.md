@@ -267,7 +267,7 @@ General:
 - A store that does not parse is never overwritten (#182, ADR-0004); `status.json` and `bridge.log` are
   the documented exceptions.
 - The `wisp-slot` version lives in TWO files — 1.7.4 in both.
-- `.context/` commits go to main, never a ticket branch.
+- `docs/context-vault/` commits go to main, never a ticket branch.
 - No PR CI — only `release.yml` on tag `v*`; the local gate *is* the gate.
 - **`Start-Sleep` is blocked in this harness** — re-read a tool call later instead.
 

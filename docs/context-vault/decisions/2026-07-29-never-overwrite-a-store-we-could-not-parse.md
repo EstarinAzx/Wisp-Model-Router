@@ -7,7 +7,7 @@ tags: [context, decision, store, data-loss]
 
 # Never overwrite a store we could not parse (#182)
 
-**Decision.** See **[ADR-0004](../../docs/adr/0004-never-overwrite-a-store-we-could-not-parse.md)** —
+**Decision.** See **[ADR-0004](../../adr/0004-never-overwrite-a-store-we-could-not-parse.md)** —
 `WispHome.merge` refuses to write when the on-disk store holds non-whitespace content that does not parse
 into an object. Reads stay permissive; absent/empty files stay writable.
 

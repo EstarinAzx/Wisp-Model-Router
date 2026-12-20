@@ -655,7 +655,7 @@ describe('Bridge — Antigravity rate limits (#190)', () => {
   };
 
   // projectId is a PLACEHOLDER on purpose — a real Cloud Code project id is account-identifying and never
-  // belongs in this repo (see .context/decisions, 2026-07-29).
+  // belongs in this repo (see docs/context-vault/decisions, 2026-07-29).
   const antigravityDeps = (over: Partial<BridgeDeps> = {}): BridgeDeps => makeDeps({
     providers: [ANTIGRAVITY],
     xaiSignedIn: async () => false,
@@ -909,7 +909,7 @@ describe('Bridge — Antigravity on the Anthropic door (#191)', () => {
     defaultModel: 'gemini-3.1-pro-low', apiKeyEnv: '', kind: 'antigravity-oauth',
   };
 
-  // projectId is a PLACEHOLDER — a real Cloud Code project id is account-identifying (see .context/decisions).
+  // projectId is a PLACEHOLDER — a real Cloud Code project id is account-identifying (see docs/context-vault/decisions).
   const deps = (over: Partial<BridgeDeps> = {}): BridgeDeps => makeDeps({
     providers: [ANTIGRAVITY],
     xaiSignedIn: async () => false,
