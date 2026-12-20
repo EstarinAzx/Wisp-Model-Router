@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-10
+previously_updated: 2026-06-10
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Side-panel feature (planned)
+
+**Status:** partial [[2026-06-17-completion-removed-slice-5-lands-the-pivots-one-way-step]] - The panel and write-only key boundary remain. Completion and its toggle were removed.
 
 10. **Panel scope = key + model + enabled toggle.** Other settings stay in `settings.json`. _Why:_ matches the ask plus the one cheap, useful toggle; avoids scope creep into a full control center.
 11. **Model picker = live `/models` list + free-text override + refresh.** _Why:_ discovery without locking the user out of unadvertised ids; manual field still works without a valid key.
@@ -17,3 +20,4 @@ tags: [context, decisions]
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-10-side-panel-implementation-post-review]]

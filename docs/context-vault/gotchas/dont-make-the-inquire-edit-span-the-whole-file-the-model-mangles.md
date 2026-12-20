@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Don't make the Inquire edit span the whole file — the model mangles untouched code
+
+**Status:** partial [[2026-06-17-edit-blocks-built-slice-8-exact-match-fails-safe-extractedittext]] - Avoid model re-emission of untouched code. Diffing the full document after exact block application is safe.
 
 Inquire sends the whole file as **context** but the edit replaces only the **target span** (selection /
 current-line). A mid-session experiment widened the no-selection span to the whole file so the model

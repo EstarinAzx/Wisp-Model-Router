@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-21
+previously_updated: 2026-06-21
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Codex Effort built (slice #24); scale widened to include `xhigh`
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Effort remains selectable. The fixed ladder and name checks yield to per-model metadata.
 
 **Decision:** Shipped the side-panel Effort knob per PRD #23. `codexReasoning(model)` →
 `codexReasoning(model, effort)` (default `medium`); new `CodexEffort` type + `DEFAULT_EFFORT`. One global
@@ -29,3 +32,4 @@ trap; don't remove that line).
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-20-codex-effort-control-prd-23]]

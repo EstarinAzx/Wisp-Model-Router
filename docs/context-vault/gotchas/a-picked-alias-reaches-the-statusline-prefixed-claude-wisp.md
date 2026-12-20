@@ -2,10 +2,13 @@
 type: gotcha
 project: wisp
 date: 2026-08-05
+updated: 2026-12-20
 tags: [context, gotcha, statusline, routing, bridge]
 ---
 
 # A picked alias reaches the statusline prefixed `claude-wisp-`, never bare
+
+**Status:** resolved - Slot 1.7.3 (`2705bac`) fixed picked-alias matching. Consumers must still normalize Claude Code IDs. See [[2026-08-05-a-duplicated-resolver-is-fixtured-with-what-its-caller-sends-not-what-its-source-names]].
 
 **The trap:** an Alias in the Routing map is named `keemee`, and `wisp routing` prints `keemee`, so every consumer is written to match `keemee`. But nothing a user *picks* ever says `keemee`. Claude Code's `/model` list **is** the Bridge's Anthropic door, and that door prefixes every row `claude-wisp-<id>` so the picker will list it at all (`bridgeAnthropic.ts:676`, slice #44). The selection is then stored verbatim — `~/.claude/settings.json` reads `"model": "claude-wisp-keemee"` — and that is the string every downstream reader receives.
 
@@ -23,6 +26,5 @@ That is exactly how the statusline broke on 2026-08-05: it matched aliases with 
 
 - [[gotchas]]
 - [[the-statusline-duplicates-resolveroute-and-drifts]]
-- [[2026-08-05-a-duplicated-resolver-is-fixtured-with-what-its-caller-sends-not-what-its-source-names]]
 - [[the-wisp-badge-runs-from-the-repo-checkout-not-the-plugin-cache]]
 - [[kimi-in-a-model-string-names-the-kimi-code-oauth-row-not-opencode-go]]

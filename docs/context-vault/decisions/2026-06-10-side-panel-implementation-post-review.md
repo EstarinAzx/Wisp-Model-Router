@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-10
+previously_updated: 2026-06-10
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Side-panel implementation (post-review)
+
+**Status:** partial [[2026-07-14-monorepo-execution-details-58-pr-70]] - Keep the webview key boundary. The monorepo extension now bundles its dependencies.
 
 **Decision:** Config writes (`model`, `enabled`) target the scope that already defines the value (`inspect()` → WorkspaceFolder / Workspace / else Global), not always `ConfigurationTarget.Global`.
 **Why:** a Global write under a workspace override is silently ineffective — the controlled panel select/checkbox would snap back. Surfaced by the multi-agent review.
@@ -26,3 +29,4 @@ tags: [context, decisions]
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-wisp-home-store-execution-details-59-pr-71]]

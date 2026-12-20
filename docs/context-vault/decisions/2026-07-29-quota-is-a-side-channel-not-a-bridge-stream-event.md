@@ -2,10 +2,15 @@
 type: decision
 project: wisp
 date: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision, bridge, statusline]
 ---
 
 # Quota is a side channel, not a BridgeStreamEvent — and a snapshot file, not a stream
+
+**Status:** partial [[2026-07-30-a-quota-window-belongs-to-the-account-a-context-reading-to-the-conversation]] - The header callback survives. The snapshot now retains other Providers’ quota.
+
+The original passive header path shipped in #171 (`3e0125e`).
 
 ## Decision
 

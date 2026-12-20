@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-17
+previously_updated: 2026-06-17
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -27,3 +28,4 @@ the edit path; it's the confirmed mangling / data-loss vector.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-17-scope-pivot-remove-completion-evolve-inquire-into-an-inline-chat]]

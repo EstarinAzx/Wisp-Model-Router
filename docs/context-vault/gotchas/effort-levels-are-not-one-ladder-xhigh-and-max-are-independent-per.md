@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Effort levels are NOT one ladder — `xhigh` and `max` are independent per-model capabilities
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Preserve per-model capability checks. Codex can accept max when advertised.
 
 `low|medium|high|xhigh|max` reads like one ascending scale, but `xhigh` and `max` are distinct features with
 **different** model sets: `max` = Opus 4.6/4.7/4.8, `xhigh` = Opus 4.7/4.8 (+ OpenAI/Codex). **Opus 4.6 takes

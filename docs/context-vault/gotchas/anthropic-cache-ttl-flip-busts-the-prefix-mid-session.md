@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, gotcha]
 ---
 
 # A cache-control TTL flip mid-session busts the whole prefix — never derive TTL from turn count
+
+**Status:** resolved - 2.0.20 fixed the mid-session switch by choosing TTL per request path. Keep TTL stable within a conversation. See [[2026-07-18-anthropic-cache-ttl-is-fixed-per-path-not-turn-count]].
 
 Anthropic keys a prompt-cache entry on its `cache_control` (including the `ttl`). Change the TTL between two
 requests of the SAME session and the second request can't read the first's entry — it re-writes the whole
@@ -24,6 +27,6 @@ never on this request's message count. The `prompt-cache MISS` line the Bridge n
 `anthropicCacheOutcome`) is the tripwire if it regresses.
 
 ## Related
+
 - [[gotchas]]
-- [[2026-07-18-anthropic-cache-ttl-is-fixed-per-path-not-turn-count]]
 - [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]

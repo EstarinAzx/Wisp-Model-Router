@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # The two doors share the error answer, not the request — SHIPPED `c697733` (#167)
+
+**Status:** partial [[2026-07-29-retry-wraps-priming-cooldown-channels-are-separate-maps]] - The terminal error path still records cooldowns. Retry wraps the stream opener.
 
 **Decision.** The OpenAI door's three per-Provider chat handlers (`handleCodexChat`,
 `handleAnthropicChat`, `handleXaiChat`) plus its inline keyed path collapse into **one
@@ -65,6 +68,4 @@ the durable half — folding the doors later is additive, not a reversal.
 ## Related
 
 - [[decisions]]
-- [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]]
 - [[2026-07-29-codex-failures-classified-unmatched-stays-502]]
-- [[a-door-commits-its-200-head-before-the-upstream-request-has-run]]

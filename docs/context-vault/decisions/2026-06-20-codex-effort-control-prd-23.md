@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-20
+previously_updated: 2026-06-20
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Codex Effort control (PRD #23)
+
+**Status:** partial [[2026-06-21-codex-effort-built-slice-24-scale-widened-to-include-xhigh]] - The knob and label stay. The three-level proposal expanded to include xhigh.
 
 **Decision:** Add a side-panel **Effort** knob (`low`/`medium`/`high`) for the **Codex Provider**, replacing
 the hardcoded `medium` in `codexReasoning`. **One global** value (not per-model), governing **every** Codex
@@ -23,3 +26,4 @@ on its *own* models and has no BYOK equivalent; only the Effort label is reprodu
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-19-codex-tracer-built-slice-13-live-round-trip-resolved-the-request]]

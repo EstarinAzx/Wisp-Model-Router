@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-10
+previously_updated: 2026-06-10
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Inline-completion design review
+
+**Status:** superseded [[2026-06-17-completion-removed-slice-5-lands-the-pivots-one-way-step]] - The inline completion subsystem was removed. Its measurements and earlier corrections remain historical.
 
 1. **Latency target ~0.5–1.5s (regime B).** Chat-on-Zen cannot hit sub-100ms FIM speed; that is accepted, not a bug. Shapes everything below.
 2. **Adaptive short completions: `maxTokens` 64, no hard newline-stop.** Keeps p50 latency in budget while still allowing 2–3 line blocks. _Why:_ a newline-stop would kill legit multi-line like `if (x) {`. **⚠️ CORRECTED 2026-06-10 — the 64 cap proved unreliable (truncated multi-line; starved reasoning models that spend the budget in `<think>`); default is now `0` = uncapped. See the "Uncapped tokens + strip reasoning" entry below.**
@@ -20,3 +23,5 @@ tags: [context, decisions]
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-10-uncapped-tokens-strip-reasoning-corrects-decision-2]]
+- [[2026-06-10-bare-model-ids-required-corrects-decision-5]]

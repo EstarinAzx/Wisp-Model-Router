@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Antigravity is a narrow port, and it never mints opaque tool ids
+
+**Status:** partial [[2026-11-11-vscode-context-and-replay-boundaries]] - Native VS Code support changed. Preserve identity, signatures and the ban on invented tool IDs.
+
+The original index captured #174 and #185 before implementation. For the later picker, wire framing, classification and Messages work see the linked decisions. Treat the initial model count and delivery deferrals as scope at that time.
 
 ## Decision
 
@@ -106,3 +111,7 @@ re-anchoring last and only on observed drift).
 - [[2026-07-29-codex-failures-classified-unmatched-stays-502]] — the classify hook Antigravity becomes the second user of
 - [[2026-07-29-two-doors-share-the-error-answer-not-the-request]] — why the Anthropic door needs its own branch
 - [[widening-a-client-stream-event-union-breaks-else-narrowing-vitest]] — the hazard if anyone tries to add an image event
+- [[2026-08-14-antigravity-model-list-is-live-static-is-fallback]]
+- [[2026-07-30-the-antigravity-arm-is-not-a-copy-of-the-anthropic-arm]]
+- [[2026-07-29-a-retyped-sse-fixture-cannot-catch-a-crlf-framing-bug]]
+- [[2026-07-30-a-classified-verdict-rides-on-the-error-not-its-message]]

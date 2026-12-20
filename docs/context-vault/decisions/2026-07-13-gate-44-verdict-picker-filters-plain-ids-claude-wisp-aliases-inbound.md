@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-13
+previously_updated: 2026-07-13
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Gate #44 verdict: picker filters plain ids → `claude-wisp-*` aliases + inbound strip
+
+**Status:** partial [[2026-07-15-alias-only-model-list-defaults-on-spec-78-ticket-81]] - Keep inbound prefix normalization. User Aliases and the empty-map fallback changed discovery.
 
 **Decision:** The Anthropic door's discovery lists **`claude-wisp-<provider>` aliases only** and strips the
 prefix inbound — Claude Code's `/model` picker filters non-`claude-*` ids (empirically confirmed: plain

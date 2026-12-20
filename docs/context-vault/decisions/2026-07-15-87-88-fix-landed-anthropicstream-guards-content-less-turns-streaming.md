@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-15
+previously_updated: 2026-07-15
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # #87/#88 fix landed: anthropicStream guards content-less turns; streaming max_tokens = model ceiling
+
+**Status:** partial [[2026-07-25-truncation-reason-rides-out-of-band-marker-gated-on-answer-text]] - Keep empty-turn detection and the streaming ceiling. Report truncation out of band and gate the text marker.
 
 **Decision:** Ported the Codex empty/truncation guard to `anthropicStream` (#87, PR #89 → `2008cd8`)
 and lifted the 16K output cap on the streaming path (#88, PR #90 → `5c24299`). Both on `main`, target

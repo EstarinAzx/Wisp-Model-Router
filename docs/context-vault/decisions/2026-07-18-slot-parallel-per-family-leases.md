@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Slot skill: parallel per-family Slots (wisp-slot 1.2.0)
+
+**Status:** partial [[2026-07-20-row-based-routing-snapshots-cli]] - Parallel, independent recovery survives. CLI snapshots replace per-family files.
 
 **Decision.** The Slot skill now supports **concurrent independent Slots** — reversing the
 `2026-07-17-slot-skill-design.md` (#110) §98 "Concurrent independent leases → out of scope"

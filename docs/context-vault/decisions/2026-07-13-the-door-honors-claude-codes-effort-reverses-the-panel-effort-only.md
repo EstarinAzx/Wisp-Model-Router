@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-13
+previously_updated: 2026-07-13
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # The door honors Claude Code's /effort (reverses the "panel effort only" deferral)
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Keep request precedence. Codex effort follows the model’s advertised values instead of a blanket clamp.
 
 **Decision:** The Anthropic door reads **`output_config.effort`** (where Claude Code's `/effort` rides) and,
 when it's a valid ladder value, it **overrides the Wisp panel effort** for the door's Codex + Anthropic sends

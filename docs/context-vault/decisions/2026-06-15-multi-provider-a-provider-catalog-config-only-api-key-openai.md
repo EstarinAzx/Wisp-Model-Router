@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-15
+previously_updated: 2026-06-15
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Multi-provider: a Provider catalog (config-only, API-key, OpenAI-compatible)
+
+**Status:** partial [[2026-06-18-codex-provider-supersede-the-no-oauth-adr-subscription-backed]] - Preserve keyed Providers and native IDs. Codex broke the API-key-only and Chat-only restrictions.
 
 **Decision:** Add multiple **Providers** as a curated **Provider catalog** plus a **Custom**
 escape hatch. v1 catalog (9 built-in): **OpenCode Zen** (default) · OpenAI · Groq · Mistral ·
@@ -59,3 +62,5 @@ and the dropped-provider calls are the load-bearing, don't-casually-revert parts
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-wisp-home-store-execution-details-59-pr-71]]
+- [[2026-06-18-zen-go-split-built-slice-12-keyid-shared-credential-added]]

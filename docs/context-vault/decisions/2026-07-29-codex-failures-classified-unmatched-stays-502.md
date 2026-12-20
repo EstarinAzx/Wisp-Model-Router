@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
@@ -67,3 +68,5 @@ treat a non-`undefined` classification as **do not retry** — all four are clie
 - [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]] — the parent harvest spec
 - [[a-door-commits-its-200-head-before-the-upstream-request-has-run]] — the trap this uncovered
 - [[2026-07-23-usage-limit-cooldown-family-fallback-only]] — the prior art this mirrors (`parseUsageLimitReset`)
+- [[codex-502-input-exceeds-context-window-is-the-providers-limit-not-the-bridge]]
+- [[2026-07-29-two-doors-share-the-error-answer-not-the-request]]

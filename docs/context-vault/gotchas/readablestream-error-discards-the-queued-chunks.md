@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # `ReadableStream` `controller.error()` discards the queued chunks
+
+The original test failure read `expected 502 to be 200` for a fixture meant to simulate partial delivery.
 
 Testing "the stream delivered some content and *then* broke" — the case #168 must **never** retry —
 the obvious fixture is wrong:

@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-17
+previously_updated: 2026-07-17
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Slot skill ships as a Claude Code plugin; the repo doubles as the marketplace
+
+**Status:** partial [[2026-07-17-slot-plugin-only-session-awareness-hook-badge]] - Keep marketplace distribution. The personal copy was retired.
 
 **Decision.** The Slot skill is distributed to other users as a Claude Code **plugin**:
 root `.claude-plugin/marketplace.json` makes the Wisp-Router repo itself a plugin
@@ -32,3 +35,4 @@ repo live, so removal just breaks future installs, not the CLI.
 - [[decisions]] — index
 - [[2026-07-17-slot-skill-lease-file-explicit-restore]]
 - [[2026-07-16-routing-cli-plus-slot-skill-not-mcp]]
+- [[2026-07-20-row-based-routing-snapshots-cli]]

@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-21
+updated: 2026-12-20
 tags: [context, decision, anthropic, oauth, identity]
 ---
 
 # metadata.user_id session_id stays per-process; identity lives on the creds bundle (#150)
+
+The per-process scope is for Anthropic OAuth’s `metadata.user_id.session_id`. Codex request identity follows its separate conversation rule.
 
 **Context.** #150 added the `metadata.user_id` blob
 (`{device_id, account_uuid, session_id}`) to every Anthropic-OAuth Messages request, plus
@@ -41,3 +44,5 @@ auth.json schema — moving it later means a migration.
 
 - [[2026-07-21-anthropic-oauth-fingerprint-unvalidated]]
 - [[oauth-recon]]
+- [[decisions]]
+- [[2026-09-07-codex-cache-identity-and-ordered-notes]]

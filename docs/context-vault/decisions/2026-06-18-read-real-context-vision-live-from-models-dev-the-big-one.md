@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-18
+previously_updated: 2026-06-18
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Read real context/vision LIVE from models.dev (the big one)
+
+**Status:** partial [[2026-06-18-drop-the-context-guess-table-keep-the-vision-fallback-resolves-the]] - Keep live catalogue lookup and the vision fallback. Remove the context guess table.
 
 **Decision:** Stop hardcoding context windows / vision. Read them live from **[models.dev](https://models.dev)**
 `api.json` — a public, no-auth aggregated catalog (~145 providers) carrying each model's real

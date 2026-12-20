@@ -1,11 +1,16 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-28
+previously_updated: 2026-07-28
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Codex 502 "input exceeds the context window" is the provider's limit, not a bridge bug
+
+**Status:** partial [[2026-07-29-codex-failures-classified-unmatched-stays-502]] - The provider limit still applies. Recognized context errors became HTTP 400 in #166. See the usage and model metadata links below.
+
+For the historical contribution of missing usage to growing context, see #164. For current Codex budgets, use account metadata and the VS Code override rules. The numeric tiers below describe the old picker.
 
 `502 provider request failed: Error: Your input exceeds the context window…` on a codex-routed turn is a
 **passthrough** — `bridgeServer.ts` catches whatever the provider throws and relays it verbatim
@@ -32,3 +37,5 @@ drop policy, build only if the 502s get frequent.
 
 - [[gotchas]] — index
 - [[active-work]] — floating pre-trim plan
+- [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]]
+- [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]]

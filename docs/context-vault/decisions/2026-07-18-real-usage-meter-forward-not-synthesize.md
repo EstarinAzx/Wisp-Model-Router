@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Forward real token usage through the Anthropic door, not synthesized zeros
+
+**Status:** partial [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]] - Keep reported usage and the fallback for absent data. Other Providers gained usage events in #165 and #169.
 
 **Decision.** The Anthropic door re-encodes every reply, and used to hardcode
 `usage: {input_tokens:0, output_tokens:0}` on both `message_start` and
@@ -38,7 +41,9 @@ undo. No wire-format lock-in, no persisted state. Verified: core vitest 506
 (`cache_read=1757` visible on a warm call).
 
 ## Related
+
 - [[decisions]]
 - [[active-work]]
 - [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
 - [[live-verify-the-bridge-from-source-isolated-wisp-home-on-a-spare-port]]
+- [[2026-07-29-chat-completions-usage-is-a-sibling-mapper-not-a-shared-one]]

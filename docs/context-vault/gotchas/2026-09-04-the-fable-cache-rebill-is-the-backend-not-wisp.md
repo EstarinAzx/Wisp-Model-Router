@@ -2,10 +2,13 @@
 type: gotcha
 project: wisp
 date: 2026-09-04
+updated: 2026-12-20
 tags: [context, gotcha, anthropic, cache, fable, cost, bridge]
 ---
 
 # The Fable cache re-bill is the backend, not Wisp
+
+The original index records no unmarked system-array tail on the observed Claude Code 2.1.26x traffic (`systemSplit.volatile` empty, `uncached_input=2`). Those turns did not exercise the #363 path.
 
 The #162 "prior write not read back" PARTIAL lines seen on the 2.0.47 Bridge — ~5-16k tokens of
 `cache_creation` per Fable turn that the next turn does not read back — are **`claude-fable-5-1` backend

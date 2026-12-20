@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-17
+previously_updated: 2026-07-17
+updated: 2026-12-20
 tags: [context, gotcha]
 ---
 
 # The Slot skill lives in the plugin — and plugin edits need a cache refresh
+
+**Status:** partial [[2026-07-17-slot-plugin-only-session-awareness-hook-badge]] - The personal copy was retired on 2026-07-17. Plugin cache refresh still matters.
 
 History: the skill existed twice, deliberately diverged (personal machine-specific
 copy in `~/.claude/skills/slot/` vs the generalized plugin copy). **Ended

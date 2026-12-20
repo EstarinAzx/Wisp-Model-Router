@@ -2,10 +2,15 @@
 type: decision
 project: wisp
 date: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision, codex, catalog]
 ---
 
 # A model list is not an accepted list — whitelist the probed ids
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - The probed responses remain evidence for that account. Commit `6d39522` removed the fixed acceptance list from the tests.
+
+The default-model guard shipped in #172 (`49761d8`). This check concerned a shipped default. It must not become a name filter on account discovery.
 
 ## Decision
 

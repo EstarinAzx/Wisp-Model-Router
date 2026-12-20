@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -21,3 +22,4 @@ panel) was the one-way door, which is exactly why it stays.
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-wisp-tui-arc-prd-57]]

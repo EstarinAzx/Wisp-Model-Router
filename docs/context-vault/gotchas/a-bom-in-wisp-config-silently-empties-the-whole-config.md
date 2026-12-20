@@ -1,11 +1,16 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, gotcha, config, windows]
 ---
 
 # A BOM in `~/.wisp/config.json` silently empties the whole config
+
+**Status:** resolved - #181 (`4ec1a81`) shipped in VSIX 1.10.0 and CLI 2.0.39. A leading BOM is handled. The #182 write guard is documented below. See [[2026-07-29-never-overwrite-a-store-we-could-not-parse]].
+
+The “Still open” paragraph below predates #182. [ADR-0004](../../adr/0004-never-overwrite-a-store-we-could-not-parse.md) subsequently blocked writes over malformed nonempty stores while preserving permissive reads.
 
 **The trap.** A UTF-8 BOM at the start of `config.json` makes Wisp discard the **entire** config — Active
 Provider, per-provider models, effort and the whole Routing map — with **exit 0 and nothing on stderr**.

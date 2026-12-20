@@ -2,10 +2,15 @@
 type: decision
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, decision, bridge, errors, antigravity]
 ---
 
 # A classified verdict rides on the Error, not on its message
+
+**Status:** partial [[2026-11-21-antigravity-retry-boundary]] - Keep the typed verdict. Untimed exhaustion now stops immediately.
+
+The index entry for #190 recorded `6a7e0fe` and a live `claude-sonnet-4-6` 429. The response carried `cooldownSeconds: 118540` against an independently measured 118,548 seconds to reset. `ProviderCooldowns.noteQuotaWindow` put the horizon on the long channel.
 
 **Context.** #190 makes Antigravity the first `ProviderExecutor` record to answer a rate limit as 429 instead
 of leaving it a 502. The record's `classify` hook receives the thrown Error and must decide: is this a
@@ -77,3 +82,4 @@ regexing `API error (429|500|502|503|504)`) still matches exactly as before. The
 - [[2026-07-29-codex-failures-classified-unmatched-stays-502]] — the #166 classifier this extends
 - [[2026-07-29-two-doors-share-the-error-answer-not-the-request]] — why the 429 is door-neutral for free
 - [[active-work]]
+- [[decisions]]

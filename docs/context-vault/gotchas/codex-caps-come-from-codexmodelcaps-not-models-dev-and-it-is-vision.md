@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Codex caps come from `codexModelCaps`, not models.dev — and it IS vision-capable
+
+**Status:** superseded [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - The table and missing-catalogue assumptions are historical. Use exact account metadata for vision and capacity.
 
 The Codex row has no models.dev `catalogKey` and the backend has no `/models` route, so the live-caps path
 (which retired the context guess table) can't reach these ids. `codexModelCaps` (in `catalog.ts`) supplies
@@ -19,3 +22,4 @@ default.
 ## Related
 
 - [[gotchas]] — index
+- [[2026-11-11-vscode-context-and-replay-boundaries]]

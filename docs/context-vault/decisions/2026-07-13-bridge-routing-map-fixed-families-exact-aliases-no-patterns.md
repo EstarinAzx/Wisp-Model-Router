@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-13
+previously_updated: 2026-07-13
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Bridge Routing map: fixed families + exact aliases, no patterns
+
+**Status:** partial [[2026-09-08-codex-model-routes]] - Exact Aliases and fixed families stay. Include exact Codex routes in precedence.
 
 **Decision:** Plan the **Routing map** (PRD #50, slices #51–#53): the Bridge resolves a requested model
 name via **Provider id → Alias (exact) → Family route (fuzzy `claude-*`) → Active Provider**, both doors
@@ -26,3 +29,4 @@ re-reading this; both were explicitly rejected, not overlooked.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-24-copilot-cli-shows-the-real-model-name-via-active-provider-routing]]

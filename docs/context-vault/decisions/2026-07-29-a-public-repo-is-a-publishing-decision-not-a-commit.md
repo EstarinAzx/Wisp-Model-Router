@@ -2,6 +2,7 @@
 type: decision
 project: wisp
 date: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision, security, credentials]
 ---
 
@@ -76,3 +77,4 @@ amount of repo surgery can do.
 - [[active-work]]
 - [[2026-07-29-antigravity-narrow-port-never-mint-opaque-tool-ids]]
 - [[2026-07-29-never-overwrite-a-store-we-could-not-parse]]
+- [[decisions]]

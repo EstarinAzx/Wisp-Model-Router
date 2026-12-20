@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-10
+previously_updated: 2026-06-10
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Comment-line clunk: deterministic guard, not prompt-only
+
+**Status:** superseded [[2026-06-17-completion-removed-slice-5-lands-the-pivots-one-way-step]] - Removing the inline provider also removed its comment guard.
 
 **Decision:** Stop the model from extending a comment line with a **deterministic** post-clean guard
 (`relocateAfterComment` in `src/extension.ts`), not by the system prompt alone. It fires only when the

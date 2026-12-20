@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-21
+previously_updated: 2026-07-21
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Server cache diagnosis adopted — authoritative for MISS, heuristic retained
+
+[2.0.47](../../../packages/tui/CHANGELOG.md) narrowed the logging rule. A stale diagnosis falls through to the heuristic. Only a non-stale server MISS suppresses it.
 
 ## Decision
 
@@ -48,5 +51,4 @@ answering (missReason absent → heuristic line).
 ## Related
 
 - [[decisions]]
-- [[2026-07-21-beta-selection-model-gated-exclusion]]
 - [[active-work]]

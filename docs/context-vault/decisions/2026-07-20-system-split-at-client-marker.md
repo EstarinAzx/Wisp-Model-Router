@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-20
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # System split at the client's cache_control marker (#139)
+
+**Status:** partial [[2026-07-21-positioned-mid-conversation-system-matters]] - Keep the client marker as the split boundary. Preserve the position of in-history system turns.
 
 **SHIPPED 2.0.25, live-verified (kill-shot: volatile change = read 9,385 / write 87; old shape read 0 / write 9,400+).**
 
@@ -26,5 +29,5 @@ Easy — `systemSplit`/`systemSuffix` are optional fields; deleting them restore
 ## Related
 
 - [[decisions]]
-- [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
 - [[2026-07-18-anthropic-cache-ttl-is-fixed-per-path-not-turn-count]]
+- [[2026-09-03-the-volatile-tail-must-sit-behind-every-message-breakpoint]]

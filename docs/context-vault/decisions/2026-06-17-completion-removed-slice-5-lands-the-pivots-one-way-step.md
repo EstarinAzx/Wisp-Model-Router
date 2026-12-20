@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-17
+previously_updated: 2026-06-17
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Completion removed (slice #5 lands the pivot's one-way step)
+
+**Status:** partial [[2026-06-17-edit-blocks-built-slice-8-exact-match-fails-safe-extractedittext]] - Completion stays removed. Only stripThink survived the edit parser replacement.
 
 **Decision:** Ripped **Completion** end-to-end — Wisp is now **Inquire-only**. Gone: the
 `InlineCompletionItemProvider` + registration, `SYSTEM_PROMPT`, the prefix/suffix context
@@ -26,3 +29,6 @@ step. `stripThink`/`stripFences` survive in `catalog.ts` (Inquire's `extractEdit
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-10-comment-line-clunk-deterministic-guard-not-prompt-only]]
+- [[2026-06-10-side-panel-feature-planned]]
+- [[2026-06-10-inline-completion-design-review]]

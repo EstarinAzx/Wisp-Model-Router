@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-19
+previously_updated: 2026-06-19
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Codex tracer built (slice #13); live round-trip resolved the request contract
+
+**Status:** partial [[2026-06-20-codex-effort-control-prd-23]] - The Responses transport stays. The fixed medium effort became a user choice.
 
 **Decision:** Shipped the Codex Provider tracer per the 2026-06-18 ADR. New pure cores in `catalog.ts`
 (TDD, `npm test` 111/111): `Provider.kind`, `isCodexProvider`, `isCodexSignedIn`, `buildCodexResponsesBody`,
@@ -47,3 +50,4 @@ contract, not preferences; don't "simplify" them away. See [[gotchas]].
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-wisp-home-store-execution-details-59-pr-71]]

@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-14
+previously_updated: 2026-06-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Inquire: a manual, whole-file, insertable-code suggestion (new feature)
+
+**Status:** superseded [[2026-06-17-scope-pivot-remove-completion-evolve-inquire-into-an-inline-chat]] - The append-only selection proposal gave way to prompted inline edits.
 
 **Decision:** Add **Inquire** (see `CONTEXT.md`) — select lines → right-click → the selection is the
 prompt, the **whole file** is context, and the result is **insertable code** rendered as ghost text

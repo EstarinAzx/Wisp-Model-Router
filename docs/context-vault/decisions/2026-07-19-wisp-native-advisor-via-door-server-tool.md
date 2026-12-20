@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-19
+previously_updated: 2026-07-19
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
@@ -117,3 +118,4 @@ engine.
 - [[claude-code-advisor-is-endpoint-gated-past-the-bridge]] — the gotcha this supersedes
 - [[2026-07-18-openclaude-cache-control-steal-list]] — prior openclaude-vs-Wisp comparison
 - [[active-work]] · [[decisions]]
+- [[2026-07-18-vscode-panel-mirrors-tui-bridge-no-env-snippets]]

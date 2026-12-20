@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-09-04
+previously_updated: 2026-09-04
+updated: 2026-12-20
 tags: [context, decisions, anthropic, cache, fable, cost]
 ---
 
 # The Fable cache re-bill is the backend's — classify it, don't chase it in Wisp
+
+The same [2.1.0 release](../../../packages/tui/CHANGELOG.md) also stopped reporting Antigravity 400, 401, 403 and 404 as 502. Upstream 5xx remained gateway errors and 429 retained separate classification. This was independent of the Fable log change.
 
 **Decision:** the `#162` "prior write not read back" stall on a Fable/Mythos-family model is named in the
 log as the **known Fable backend re-bill** and is otherwise left alone. No request-shaping change is made

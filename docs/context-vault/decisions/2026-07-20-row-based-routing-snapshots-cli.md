@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-20
+previously_updated: 2026-07-20
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
@@ -36,3 +37,5 @@ row-based contract. The skill rewrite is prose.
 - [[decisions]]
 - [[2026-07-18-slot-parallel-per-family-leases]]
 - [[2026-07-17-slot-skill-lease-file-explicit-restore]]
+- [[2026-07-17-slot-plugin-only-session-awareness-hook-badge]]
+- [[2026-09-08-codex-model-routes]]

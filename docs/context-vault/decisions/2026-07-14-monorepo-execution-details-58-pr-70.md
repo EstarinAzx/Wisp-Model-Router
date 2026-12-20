@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Monorepo execution details (#58 / PR #70)
+
+**Status:** partial [[2026-07-14-oauth-managers-live-in-core-active-signed-in-61-pr-73]] - Keep raw TypeScript bundling. Both OAuth managers subsequently moved into core.
 
 **Decision:** `@wisp/core` has no build step — `main`/`types` point straight at `src/index.ts`
 and each face bundles the raw TS source (extension: esbuild → `dist/extension.js`, `tsc`
@@ -21,3 +24,5 @@ ADR-0001's "OAuth clients already vscode-free" was imprecise — clients yes, ma
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-10-side-panel-implementation-post-review]]
+- [[packaging-ships-node-modules-bundling-is-optional-size-only]]

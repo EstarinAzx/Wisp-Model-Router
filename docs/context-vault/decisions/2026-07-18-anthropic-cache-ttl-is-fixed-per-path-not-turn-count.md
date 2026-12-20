@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Anthropic cache TTL is fixed per request PATH, not derived from turn count (supersedes the ttl half of #111)
+
+The path-based correction shipped in 2.0.20.
 
 **Decision.** `buildAnthropicMessagesBody` no longer chooses the cache TTL from `convo.length`. It takes a
 `cacheTtl: '5m' | '1h'` from the caller (default `'1h'`) and applies it to every breakpoint on the body.
@@ -41,6 +44,8 @@ input. This is the observability the #111 regression previously had none of (rea
 turn-2 cache bust. Treat the fixed-per-path TTL as load-bearing.
 
 ## Related
+
 - [[decisions]]
 - [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
 - [[gotchas]]
+- [[2026-07-18-openclaude-cache-control-steal-list]]

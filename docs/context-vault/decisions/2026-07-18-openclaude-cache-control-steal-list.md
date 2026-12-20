@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # OpenClaude cache_control: what Wisp steals next (and what it doesn't)
+
+**Status:** partial [[2026-07-18-anthropic-cache-ttl-is-fixed-per-path-not-turn-count]] - Keep the marker walk and parked alternatives. Request path now sets the TTL.
+
+The turn-count version of the first option shipped in 2.0.19. The next release changed that policy.
 
 **Decision.** After comparing openclaude's Anthropic OAuth + prompt-cache path to Wisp's
 `buildAnthropicMessagesBody` (#111), the burn hole is already closed. Next Wisp update may
@@ -84,6 +89,6 @@ optional next in buildAnthropicMessagesBody only (~20 lines, no new module):
 **Gate 2026-07-18:** opened by request; steal #1 shipped. #2 already true for short convos (STEP walk places one end marker). #3 still parked (no side-queries).
 
 ## Related
-- [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
+
 - [[2026-07-18-thinking-passthrough-raw-sidecar]]
 - [[decisions]]

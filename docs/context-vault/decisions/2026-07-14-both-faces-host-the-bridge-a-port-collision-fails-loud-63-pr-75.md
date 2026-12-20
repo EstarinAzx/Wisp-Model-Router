@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Both faces host the Bridge; a port collision fails loud (#63 / PR #75)
+
+**Status:** partial [[2026-07-17-bridge-idempotent-on-showlog-panel-command-first-headless-cli]] - Both hosts and the collision rule stay. The TUI command now ensures the Bridge is on.
 
 **Decision:** the Bridge engine (`createBridgeServer`, in core) is hosted **in-process by whichever
 face wants it** — the extension keeps its host (per the #66 cancellation), the TUI gains `/bridge`

@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-13
+previously_updated: 2026-07-13
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # OAuth model lists + caps go live from models.dev
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Keep the Anthropic path separate. Codex uses the account catalogue without name filters.
 
 **Decision:** The Codex/Anthropic panel dropdowns and picker caps are models.dev-sourced
 (`codexModelsFrom`/`anthropicModelsFrom` + `lookupModelsDevCaps` under the `openai`/`anthropic` keys);
@@ -22,3 +25,4 @@ means offline behavior IS the old behavior.
 ## Related
 
 - [[decisions]] — index
+- [[2026-11-11-vscode-context-and-replay-boundaries]]

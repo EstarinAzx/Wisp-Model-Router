@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-23
+previously_updated: 2026-06-23
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -52,3 +53,4 @@ don't "simplify" Anthropic tools toward the Codex/strict shape, or the backend r
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-23-anthropic-native-chat-streaming-slice-29-model-spec-1m-caps-effort]]

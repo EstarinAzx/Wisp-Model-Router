@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-15
+previously_updated: 2026-07-15
+updated: 2026-12-20
 tags: [context, decisions, bridge, claude-code]
 ---
 
 # The Anthropic door must honor `stream:false` — Claude Code `/model` validation is non-streaming
+
+The original index records this validation fix in wisp-router 2.0.6.
 
 **Decision:** the Bridge Anthropic door (`/v1/messages`) branches on the request's `stream` flag. `true`
 → the existing SSE encoder. `false` → buffer the provider stream into ONE JSON Messages object carrying a
@@ -31,3 +34,4 @@ SSE-only — the regression test in `bridgeServer.test.ts` (non-streaming POST �
 
 - [[decisions]] — index
 - [[active-work]] · [[overview]]
+- [[2026-07-13-bridge-anthropic-door-claude-code-as-a-bridge-consumer-prd-43-slices]]

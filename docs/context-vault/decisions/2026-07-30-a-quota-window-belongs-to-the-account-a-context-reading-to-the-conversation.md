@@ -2,10 +2,15 @@
 type: decision
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, decision, statusline, quota]
 ---
 
 # A quota window belongs to the account, a context reading to the conversation
+
+**Status:** partial [[2026-09-03-quota-ledger-fallback]] - Quota belongs to the account. A turn without meters keeps its last reading.
+
+The index records `5592f44` for wisp-router 2.0.42 and wisp-slot 1.7.0.
 
 ## Decision
 
@@ -71,3 +76,4 @@ overwrite in one line.
   soften it: the file is still one per machine
 - [[the-wisp-badge-runs-from-the-repo-checkout-not-the-plugin-cache]] — why the redesigned block was live
   before the plugin cache moved off 1.6.0
+- [[2026-11-11-explicit-quota-refresh]]

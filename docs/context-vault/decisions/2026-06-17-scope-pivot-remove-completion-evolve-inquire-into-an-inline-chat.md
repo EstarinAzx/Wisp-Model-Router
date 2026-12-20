@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-17
+previously_updated: 2026-06-17
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Scope pivot: remove Completion, evolve Inquire into an inline-chat editor
+
+**Status:** partial [[2026-06-17-inquire-edit-fidelity-search-replace-edit-blocks-supersedes-whole]] - Keep prompted inline edits and diff review. Use targeted blocks for the replacement text.
 
 **Decision:** Deprecate **Completion** (the always-on, `enabled`-gated ghost-text autocomplete) and
 evolve **Inquire** from a ghost-text Suggestion into a VS Code inline-chat-style **editor**: an
@@ -37,3 +40,6 @@ add+delete control driven by an explicit prompt. Three constraints fixed the sha
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-15-inquire-built-spike-confirmed-resolves-the-2026-06-14-unproven-risk]]
+- [[2026-06-14-inquire-a-manual-whole-file-insertable-code-suggestion-new-feature]]
+- [[2026-06-17-completion-removed-slice-5-lands-the-pivots-one-way-step]]

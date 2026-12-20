@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-25
+previously_updated: 2026-07-25
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # `[1m]` is a harness-local label, not a wire model id — SHIPPED 2.0.36
+
+**Status:** partial [[2026-11-20-claude-exact-context]] - Keep tier labels off the provider wire. Use the launcher contract for signed exact budgets.
 
 **Decision.** A trailing `[1m]` on a Claude model id is a **Claude Code-local label**
 that sets *its* context budget and compaction point. It is not a model the backend

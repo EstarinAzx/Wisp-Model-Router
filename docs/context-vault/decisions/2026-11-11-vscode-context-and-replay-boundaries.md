@@ -2,6 +2,7 @@
 type: decision
 project: wisp
 date: 2026-11-11
+updated: 2026-12-20
 tags: [context, vscode, codex, antigravity]
 ---
 
@@ -33,3 +34,4 @@ synthetic/source qualification does not establish live service entitlement or se
 - [[decisions]]
 - [[active-work]]
 - [[flows]]
+- [[2026-07-29-antigravity-narrow-port-never-mint-opaque-tool-ids]]

@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-16
+previously_updated: 2026-07-16
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Anthropic cache breakpoints are Wisp-placed, not passed through (#111)
+
+**Status:** partial [[2026-07-20-system-split-at-client-marker]] - Wisp places the markers. Read the client’s system marker as a boundary without copying it verbatim.
+
+The original two-marker design shipped in 2.0.10. The later walk can use up to four markers. See [the current marker walk](../../../packages/core/src/anthropic.ts) and the separate TTL decision.
 
 **Decision.** `buildAnthropicMessagesBody` places exactly two `cache_control: ephemeral`
 breakpoints on every outbound Messages body: the LAST system block and the FINAL message's
@@ -29,5 +34,8 @@ intermediate breakpoints only if observed.
 the 10x burn — treat the two breakpoints as load-bearing when touching the body builder.
 
 ## Related
+
 - [[decisions]]
 - [[gotchas]]
+- [[2026-07-18-anthropic-cache-ttl-is-fixed-per-path-not-turn-count]]
+- [[2026-07-19-advisor-cache-control-mutation-and-reviewer-frame]]

@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-22
+previously_updated: 2026-07-22
+updated: 2026-12-20
 tags: [context, gotcha]
 ---
 
 # Advisor mode forks the cache prefix into two variants (aux forks, not user toggles)
+
+The original index records #158, #159 and #160 as resolved investigations. The two cache variants can still occur.
 
 Advisor mode appends the synthetic `advisor` tool to the request's tools array, and tools sit inside the
 Anthropic cached prefix. But the thing that alternates advisor-on/advisor-off within one conversation is
@@ -39,6 +42,6 @@ is Claude Code's background machinery. Like the TTL trap in
 [[anthropic-cache-ttl-flip-busts-the-prefix-mid-session]], the fix is recognizing the shape, not chasing it.
 
 ## Related
+
 - [[gotchas]]
-- [[anthropic-cache-ttl-flip-busts-the-prefix-mid-session]]
 - [[claude-code-advisor-is-endpoint-gated-past-the-bridge]]

@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, decision, statusline, quota]
 ---
 
 # The statusline finds its quota by Provider, in either of two places
+
+**Status:** partial [[2026-09-03-quota-ledger-fallback]] - Keep the Provider lookup and model check. Eviction requires fresh meters.
 
 ## Decision
 
@@ -65,9 +68,5 @@ they test something ([[verifying-a-fix-release-needs-the-previous-version-as-a-c
 ## Related
 
 - [[decisions]]
-- [[2026-07-30-a-quota-window-belongs-to-the-account-a-context-reading-to-the-conversation]]
-- [[status-json-is-global-so-it-cannot-observe-another-session]]
-- [[the-statusline-duplicates-resolveroute-and-drifts]]
 - [[an-empty-quota-ledger-is-usually-correct-not-broken]]
-- [[the-wisp-badge-runs-from-the-repo-checkout-not-the-plugin-cache]]
-- [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
+- [[2026-11-11-explicit-quota-refresh]]

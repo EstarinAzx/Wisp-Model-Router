@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-28
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Codex caps fallback tiers by family; a picker-surface fix ships in the vsix, not npm
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - The VSIX delivery boundary stands. Account metadata replaces the hardcoded tiers.
 
 **Decision.** `codexModelCaps` (codex.ts) tiers its offline fallback to mirror
 models.dev's openai entries: gpt-5.4+ flagships (incl. the 5.6 sol/terra/luna
@@ -43,5 +46,4 @@ text is captured.
 ## Related
 
 - [[decisions]] — index
-- [[codex-502-input-exceeds-context-window-is-the-providers-limit-not-the-bridge]]
 - [[2026-06-18-read-real-context-vision-live-from-models-dev-the-big-one]]

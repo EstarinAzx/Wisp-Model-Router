@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, gotcha]
 ---
 
 # The TUI had THREE copies of "resolve this Provider's key" — an OAuth-credentialed row 401s on the ones you miss
+
+**Status:** resolved - #170 (`d656686`) unified TUI bearer lookup for the Bridge, model probe and test. Live subscription acceptance is a separate question. See [[2026-07-29-oauth-credentialed-but-keyed-on-the-wire-resolves-at-the-keyfor-seam]].
 
 **The trap.** `packages/tui/src` resolved a Provider's bearer in **three independent places**, each with its
 own inline copy of the same expression:
@@ -51,5 +54,4 @@ the key is inert and the user is stuck with no way to tell.
 
 ## Related
 
-- [[2026-07-29-oauth-credentialed-but-keyed-on-the-wire-resolves-at-the-keyfor-seam]]
 - [[gotchas]]

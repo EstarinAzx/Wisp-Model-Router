@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
@@ -54,3 +55,4 @@ alone would have shipped a Provider that silently answers nothing.
 - [[2026-07-29-two-doors-share-the-error-answer-not-the-request]]
 - [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
 - [[the-schema-cleaner-is-safe-because-of-its-walker-not-only-its-scope]]
+- [[decisions]]

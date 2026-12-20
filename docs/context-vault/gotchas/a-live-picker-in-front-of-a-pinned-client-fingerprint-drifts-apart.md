@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-09-02
+previously_updated: 2026-09-02
+updated: 2026-12-20
 tags: [context, gotchas, anthropic, release]
 ---
 
 # A live picker in front of a pinned client fingerprint drifts apart
+
+The client version floor still matters. For the separate one-tap binding, [2.3.1](../../../packages/tui/CHANGELOG.md) replaced the fixed family table with stable IDs from the public catalogue. Incomplete data leaves routes intact.
 
 Wisp's Anthropic dropdown is **live** (models.dev, no family whitelist, so a brand-new family appears
 by itself) while the client fingerprint it speaks with is **hardcoded**. Those two facts are each
@@ -48,6 +51,4 @@ same discipline).
 
 - [[gotchas]] — index
 - [[2026-09-02-the-advertised-claude-cli-version-is-a-per-model-floor]]
-- [[accidental-tui-open-rewrites-all-family-routes]]
-- [[a-marker-grep-proves-nothing-without-a-marker-present-in-both]]
 - [[2026-08-14-antigravity-model-list-is-live-static-is-fallback]]

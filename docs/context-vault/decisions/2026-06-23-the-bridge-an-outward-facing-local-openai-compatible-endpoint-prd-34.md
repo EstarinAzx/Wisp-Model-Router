@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-23
+previously_updated: 2026-06-23
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # The Bridge: an outward-facing local OpenAI-compatible endpoint (PRD #34, slices #35–#40)
+
+**Status:** partial [[2026-07-13-bridge-anthropic-door-claude-code-as-a-bridge-consumer-prd-43-slices]] - Loopback authentication stands. The OpenAI-only constraint ended with the Messages endpoint.
+
+The extension-only constraint depended on editor storage. ADR-0002 moved the credentials to the shared store and #63 added a second host. The listener still requires authentication.
 
 **Decision:** Add the **Bridge** (new `CONTEXT.md` term) — a local OpenAI-compatible HTTP endpoint Wisp
 exposes so tools **outside** VS Code (primarily a GitHub Copilot CLI session running inside VS Code) reach
@@ -44,3 +49,5 @@ re-reading the SecretStorage reason.
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-both-faces-host-the-bridge-a-port-collision-fails-loud-63-pr-75]]
+- [[2026-07-14-wisp-home-store-execution-details-59-pr-71]]

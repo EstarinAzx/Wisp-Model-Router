@@ -2,10 +2,15 @@
 type: decision
 project: wisp
 date: 2026-08-14
+updated: 2026-12-20
 tags: [context, decision, quota, providers, anthropic, codex, status, recon]
 ---
 
 # The usage endpoint is the same ledger as the turn headers, reached without a turn
+
+**Status:** partial [[2026-11-11-explicit-quota-refresh]] - The endpoint comparison holds. Explicit refresh shipped after the deferral.
+
+The original comparison found neither usage route in Traycer’s open `protocol` package or the CLIProxyAPI clone. The vendors’ shipped clients supplied the endpoints.
 
 ## Decision
 
@@ -62,7 +67,6 @@ or if the readings stop agreeing with the header meters.
 
 - [[decisions]]
 - [[quota-recon]]
-- [[2026-07-30-an-advertised-ceiling-that-never-decrements-is-not-a-meter]]
 - [[2026-07-30-a-quota-window-belongs-to-the-account-a-context-reading-to-the-conversation]]
 - [[a-cancelled-response-body-cannot-test-whether-a-counter-decrements]]
 - [[the-usage-payload-names-most-of-its-buckets-in-unstable-codenames]]

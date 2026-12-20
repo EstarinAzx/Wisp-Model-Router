@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # A Bridge door commits its 200 head before the upstream request has run
+
+**Status:** resolved - #167 (`c697733`) primes the stream before sending HTTP 200. Failures after delivery still use the stream error path. See [[2026-07-29-two-doors-share-the-error-answer-not-the-request]].
 
 The provider streams (`codexStream`, `anthropicStream`, `xaiStream`) are **async generators**, so calling one
 performs **no IO at all**. The `fetch` — and any 4xx it throws — happens on the **first pull**, inside the

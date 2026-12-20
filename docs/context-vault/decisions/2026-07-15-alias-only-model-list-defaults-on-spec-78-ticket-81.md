@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-15
+previously_updated: 2026-07-15
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -24,3 +25,4 @@ regardless; an empty model list is never right.
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-13-gate-44-verdict-picker-filters-plain-ids-claude-wisp-aliases-inbound]]

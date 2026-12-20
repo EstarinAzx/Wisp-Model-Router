@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, decision, quota, providers, xai, antigravity, opencode, status]
 ---
 
 # An advertised ceiling that never decrements is not a meter
+
+The drained Antigravity response showed transport metadata such as `server-timing`, which supplied no quota reading.
 
 ## Decision
 
@@ -75,6 +78,4 @@ Re-open if any of these change:
 - [[decisions]]
 - [[quota-recon]]
 - [[2026-07-30-a-quota-window-belongs-to-the-account-a-context-reading-to-the-conversation]]
-- [[2026-07-29-quota-is-a-side-channel-not-a-bridge-stream-event]]
-- [[a-cancelled-response-body-cannot-test-whether-a-counter-decrements]]
 - [[an-empty-quota-ledger-is-usually-correct-not-broken]]

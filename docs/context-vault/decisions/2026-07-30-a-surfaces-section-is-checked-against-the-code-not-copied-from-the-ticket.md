@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, decision, release, surfaces, antigravity]
 ---
 
 # A `### Surfaces` section is checked against the code, not copied from the ticket
+
+The #192 cut was PR #198. The tag was held at the time of the index entry. [2.0.41](../../../packages/tui/CHANGELOG.md) records the release.
 
 **Context.** #192 is the release cut for spec #185 (Antigravity). Its whole reason to exist is the rule from
 [[2026-07-29-a-release-cut-names-its-surfaces-npm-is-one-of-three]]: **npm is one of three faces**, so every
@@ -82,3 +85,4 @@ depends on had even merged.
 - [[2026-07-29-a-release-cut-names-its-surfaces-npm-is-one-of-three]] — the rule this decision operationalises
 - [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
 - [[2026-07-29-antigravity-narrow-port-never-mint-opaque-tool-ids]] — the spec whose plan said "picker deferred"
+- [[decisions]]

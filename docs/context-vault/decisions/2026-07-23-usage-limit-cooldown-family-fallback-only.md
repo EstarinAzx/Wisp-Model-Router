@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-23
+previously_updated: 2026-07-23
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Usage-limit cooldown is in-memory, and only family routes fall back — SHIPPED 2.0.34 (#161)
+
+**Status:** partial [[2026-07-29-retry-wraps-priming-cooldown-channels-are-separate-maps]] - In-memory family fallback survives. Repeated transient failures have their own short cooldown.
 
 **Decision.** `createProviderCooldowns` / `withCooldownFallback` (`routing.ts`,
 wired in `bridgeServer.ts`): a provider whose error is a `429 usage_limit_reached`

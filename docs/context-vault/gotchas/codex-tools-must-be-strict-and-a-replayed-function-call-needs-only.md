@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Codex tools must be STRICT, and a replayed `function_call` needs only `call_id` (not `id`)
+
+The strict-schema example is scoped to the native tool path. The Messages adapter has a separate non-strict rule for external tools.
 
 Two facts for the #15 agent round-trip. **(1) Strict schemas:** `toCodexResponsesTools` runs every tool's
 `inputSchema` through `enforceStrictResponsesSchema` — every object gets `additionalProperties:false` and
@@ -23,3 +26,4 @@ round-trip id — that is what `function_call_output.call_id` must match. See [[
 ## Related
 
 - [[gotchas]] — index
+- [[2026-07-13-the-bridge-door-forwards-codex-tools-strict-false-external-toolsets]]

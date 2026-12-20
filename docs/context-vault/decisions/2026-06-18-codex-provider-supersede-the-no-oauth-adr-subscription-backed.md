@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-18
+previously_updated: 2026-06-18
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Codex Provider: supersede the no-OAuth ADR (subscription-backed)
+
+**Status:** partial [[2026-07-14-wisp-home-store-execution-details-59-pr-71]] - Subscription OAuth and Responses remain. Credentials moved out of SecretStorage.
 
 **Decision:** Add a **Codex Provider** — a new Provider *kind* reached by ChatGPT-account
 **OAuth sign-in**, running OpenAI's Codex models on the user's subscription via the **Responses
@@ -36,3 +39,5 @@ the project now intentionally has two Provider kinds. Reference for the flow: `X
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-15-multi-provider-a-provider-catalog-config-only-api-key-openai]]
+- [[2026-06-19-codex-tool-calling-parity-slice-15-the-toolcalling-flag-is-now-honest]]

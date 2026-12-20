@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-08-05
+previously_updated: 2026-08-05
+updated: 2026-12-20
 tags: [context, decisions, statusline, routing, testing]
 ---
 
 # A duplicated resolver is fixtured with what its CALLER sends, not what its source names
+
+The initial suite passed 10 checks with a bare Alias fixture even while normal picker input failed. Treat that count as the original control.
 
 **Decision:** `plugins/slot/statusline/check.js` must drive every route case with the model id **Claude Code actually sends** — the picker's `claude-wisp-<name>` form, tier suffix included — not the bare Alias name the Routing map stores. Bare-id cases stay, but only as the secondary shape (a hand-set `ANTHROPIC_MODEL`); the prefixed form is the primary. The reader normalizes (`^claude-wisp-` then a trailing `[…]`) before any exact match.
 
@@ -24,5 +27,4 @@ Corollary already in force and reaffirmed: a new assertion is worth nothing unti
 - [[decisions]]
 - [[a-picked-alias-reaches-the-statusline-prefixed-claude-wisp]]
 - [[the-statusline-duplicates-resolveroute-and-drifts]]
-- [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
 - [[2026-07-30-the-statusline-finds-its-quota-by-provider-in-either-of-two-places]]

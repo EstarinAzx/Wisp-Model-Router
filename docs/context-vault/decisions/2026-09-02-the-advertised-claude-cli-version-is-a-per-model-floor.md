@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-09-02
+previously_updated: 2026-09-02
+updated: 2026-12-20
 tags: [context, decisions, anthropic, release]
 ---
 
 # The advertised claude-cli version is a per-model floor, not decoration
+
+The index identifies `ad57f34` as the release change. The old one-tap binding could silently downgrade a working route because `withFamilyRoute` checked the Provider ID without validating the pinned model.
 
 **Decision:** `CLAUDE_CODE_VERSION` tracks the **shipping** `claude-cli`, and a new Claude family
 landing in the live picker is the trigger to re-check it. Bumped 2.1.219 → **2.1.258** and shipped as
@@ -50,7 +53,6 @@ strings.
 
 - [[decisions]] — index
 - [[a-live-picker-in-front-of-a-pinned-client-fingerprint-drifts-apart]]
-- [[2026-08-14-antigravity-model-list-is-live-static-is-fallback]]
 - [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
 - [[a-bundled-dependency-is-not-a-face-but-every-face-carries-it]]
 - [[a-marker-grep-proves-nothing-without-a-marker-present-in-both]]

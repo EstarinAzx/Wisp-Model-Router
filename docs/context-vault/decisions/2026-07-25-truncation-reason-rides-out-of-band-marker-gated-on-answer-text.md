@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-25
+previously_updated: 2026-07-25
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -36,3 +37,4 @@ bogus `tool_use` block. The buffered reducer is guarded and safe.
 
 - [[decisions]] — index
 - [[cc-transcript-rows-are-blocks-not-messages]] — the trap that made this look like data loss
+- [[2026-07-15-87-88-fix-landed-anthropicstream-guards-content-less-turns-streaming]]

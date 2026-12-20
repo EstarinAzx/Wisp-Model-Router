@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
@@ -69,5 +70,5 @@ its own record.
 
 - [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]]
 - [[2026-07-29-chat-completions-usage-is-a-sibling-mapper-not-a-shared-one]]
-- [[a-shared-bearer-rule-or-the-oauth-row-401s-on-half-the-paths]]
 - [[active-work]]
+- [[decisions]]

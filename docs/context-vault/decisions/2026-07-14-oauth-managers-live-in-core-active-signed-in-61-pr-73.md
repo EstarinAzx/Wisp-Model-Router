@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -24,3 +25,5 @@ user's route is worse than showing an unusable-but-selected row.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-22-anthropic-oauth-provider-prd-27-scope-architecture-accepted-risk]]
+- [[2026-07-14-monorepo-execution-details-58-pr-70]]

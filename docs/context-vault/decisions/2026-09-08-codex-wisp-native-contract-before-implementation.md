@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-09-08
+previously_updated: 2026-09-08
+updated: 2026-12-20
 tags: [context, decisions, codex, bridge]
 ---
 
 # Codex Wisp follows the native contract before implementation
+
+The planning target was 2.1.4. For the later exact routing extension see the 2.1.5 record below.
 
 **Decision:** The accepted compatibility contract is [spec #208](https://github.com/EstarinAzx/Wisp-Router/issues/208), implemented by #209–#211. It preserves native model selection and uses the existing live Routing map. The spec owns the supported stateless subset, explicit limits, and credential-boundary mechanism.
 
@@ -18,3 +21,4 @@ tags: [context, decisions, codex, bridge]
 - [[decisions]]
 - [[active-work]]
 - [[happy-path]]
+- [[2026-09-08-codex-model-routes]]

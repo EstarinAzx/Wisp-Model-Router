@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # CLIProxyAPI harvest scoped — minimum record, usage first, registry rejected
+
+This was the #164 plan before implementation. For the delivered usage and error paths see [2.0.38](../../../packages/tui/CHANGELOG.md) and the linked decisions. The missing usage that prevented automatic compaction was part of the original diagnosis.
 
 ## Decision
 
@@ -68,3 +71,9 @@ paragraph in #164 saying what would revive them.
 - [[active-work]]
 - [[codex-502-input-exceeds-context-window-is-the-providers-limit-not-the-bridge]] — the gotcha this supersedes in part: the Bridge does relay verbatim, but it is also why the conversation got big enough to be rejected
 - [[both-oauth-providers-ship-quota-headers-codex-rejects-gpt-5-3-codex]] — the header recon that unblocked #171 and surfaced #172
+- [[2026-07-18-real-usage-meter-forward-not-synthesize]]
+- [[2026-07-29-chat-completions-usage-is-a-sibling-mapper-not-a-shared-one]]
+- [[2026-07-29-retry-wraps-priming-cooldown-channels-are-separate-maps]]
+- [[2026-07-29-two-doors-share-the-error-answer-not-the-request]]
+- [[2026-07-29-codex-failures-classified-unmatched-stays-502]]
+- [[2026-07-29-oauth-credentialed-but-keyed-on-the-wire-resolves-at-the-keyfor-seam]]

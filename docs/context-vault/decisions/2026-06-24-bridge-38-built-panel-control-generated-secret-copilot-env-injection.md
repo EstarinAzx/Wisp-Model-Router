@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-24
+previously_updated: 2026-06-24
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Bridge #38 built: panel control + generated secret + COPILOT_* env injection
+
+**Status:** partial [[2026-07-14-wisp-home-store-execution-details-59-pr-71]] - Keep authenticated loopback access. The shared store replaces the editor secret slot.
 
 **Decision:** Shipped slice #38 — the side-panel Bridge control, the real access secret, and the #35 env
 injection, all in the three existing files (`extension.ts`, `sidePanelProvider.ts`, `webview/app.tsx`); no
@@ -51,3 +54,4 @@ a real `chat.completion` through `opencode-go`. **Still pending:** the real Copi
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-24-copilot-cli-shows-the-real-model-name-via-active-provider-routing]]

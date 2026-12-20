@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-15
+previously_updated: 2026-06-15
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Inquire built; spike confirmed (resolves the 2026-06-14 unproven risk)
+
+**Status:** superseded [[2026-06-17-scope-pivot-remove-completion-evolve-inquire-into-an-inline-chat]] - The v0.0.4 ghost-text implementation is historical. The editor pivot replaced that interaction.
 
 **Decision:** Inquire shipped in `src/extension.ts` + `package.json` (v0.0.4). The manual ghost-text
 mechanic **works**: collapse the selection (inline ghost text will not render while a selection is

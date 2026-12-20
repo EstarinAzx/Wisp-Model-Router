@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-19
+previously_updated: 2026-07-19
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Claude Code Advisor through Wisp — RESOLVED, shipped 2.0.21 (was never endpoint-gated)
+
+**Status:** resolved - 2.0.21 shipped the Advisor server-tool path. The launcher prerequisite below still applies. See [[2026-07-19-wisp-native-advisor-via-door-server-tool]].
 
 **Current truth:** the Advisor **works** through a wisp-launched session as of `wisp-router@2.0.21`.
 The door plays the server-tool role; `/advisor` picks the reviewer, routed through the Routing map.

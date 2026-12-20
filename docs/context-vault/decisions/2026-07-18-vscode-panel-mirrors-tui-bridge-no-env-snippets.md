@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-18
+previously_updated: 2026-07-18
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # vscode Claude Code card mirrors the TUI `/bridge` screen — no env snippets
+
+**Status:** partial [[2026-07-19-wisp-native-advisor-via-door-server-tool]] - The launcher card stays. The Advisor warning was removed.
 
 **Decision:** The side panel's **Claude Code** card renders only the facts the TUI `BridgeScreen`
 (`packages/tui/src/infoScreens.tsx:29-72`) shows — a `claude-wisp [args…]` launch line, the

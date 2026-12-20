@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-17
+previously_updated: 2026-07-17
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Slot goes plugin-only on the dev machine + session-awareness = hook + badge (#124)
+
+**Status:** partial [[2026-07-20-row-based-routing-snapshots-cli]] - Plugin delivery and session awareness survive. Snapshot state replaces file-based recovery.
 
 **Decision.** From the 2026-07-17 #124 grill:
 

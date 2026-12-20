@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Wisp TUI arc (PRD #57)
+
+**Status:** partial [[2026-07-14-panel-stays-two-full-faces-over-one-backend-66-cancelled]] - Keep the shared core, TUI and launcher. Cancellation of #66 preserves the panel and Inquire.
 
 **Decision:** the Wisp TUI becomes the face and only config surface of Wisp; the extension
 shrinks to VS Code chat routing (v2.0.0, panel + Inquire removed); the Bridge (both dialects)
@@ -25,3 +28,4 @@ moment nothing can configure Wisp.
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-14-monorepo-execution-details-58-pr-70]]

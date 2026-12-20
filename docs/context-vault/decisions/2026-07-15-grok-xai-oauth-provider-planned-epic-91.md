@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-15
+updated: 2026-12-20
 tags: [context, decision, provider, oauth, grok]
 ---
 
 # Grok (xAI OAuth) provider planned — epic #91, target 2.0.5
+
+Delivery is recorded in [[2026-07-15-grok-xai-oauth-provider-shipped-live-verified]]. The probe established functionality, leaving the billing question open.
 
 **Decision.** Add a fourth OAuth Provider kind, `xai-oauth` (Grok / xAI), mirroring the **Codex** path (OAuth + Responses API + subscription proxy + `x-grok-*` headers). A Grok subscriber signs in once and reaches Grok Build (+ Composer + Grok 4.5) through both faces.
 
@@ -23,3 +26,7 @@ tags: [context, decision, provider, oauth, grok]
 **Open caveat.** `grok-4.5` rides the public `api.x.ai` lane (not the sub proxy); the OAuth token reaches it via the `api:access` scope, but whether xAI bills it under SuperGrok or as metered API usage is **unverified**. `grok-build`/`composer` are squarely inside the subscription.
 
 **Sliced.** Epic **#91** → **#92** catalog → **#93** XaiAuth / **#94** client → **#95** Bridge → **#96** TUI / **#97** VS Code → **#98** release. ~60+ touch points mapped (catalog kind + provider checks + model caps, `bridgeServer` dispatch, extension deps, chatProvider send, TUI slash handlers, tests). Chain is **self-promoting**: closing a slice labels its now-unblocked dependents `ready-for-agent`, so `/loop /preset ticket-loop` (self-paced) walks the whole tree; each leg reads its blockers' breadcrumbs + committed code first. Public xAI constants + model caps live in the **epic #91 body** — source of truth, don't re-derive.
+
+## Related
+
+- [[decisions]]

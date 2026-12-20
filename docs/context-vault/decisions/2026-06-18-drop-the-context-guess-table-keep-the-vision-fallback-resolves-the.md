@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-18
+previously_updated: 2026-06-18
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -21,3 +22,4 @@ neutral default is the intended behaviour.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-18-read-real-context-vision-live-from-models-dev-the-big-one]]

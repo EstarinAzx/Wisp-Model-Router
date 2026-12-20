@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-24
+previously_updated: 2026-06-24
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Copilot CLI shows the real model name, via active-Provider routing fallback (#b)
+
+**Status:** partial [[2026-07-13-bridge-routing-map-fixed-families-exact-aliases-no-patterns]] - The launch label remains a snapshot. Exact Aliases and Family routes precede fallback.
 
 **Decision:** Inject `COPILOT_MODEL` = the active Provider's **resolved model name** (`activeModel()`), not its
 Provider id, so Copilot CLI's UI shows the real model. To keep routing working, `handleChat` now routes a

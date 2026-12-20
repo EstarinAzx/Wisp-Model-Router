@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, gotchas]
 ---
 
 # Both OAuth Providers ship quota headers — and the Codex OAuth path rejects `gpt-5.3-codex`
+
+**Status:** partial [[2026-07-29-a-model-list-is-not-an-accepted-list-whitelist-the-probed-ids]] - The failing default changed in #172. Preserve the quota observations and distinguish account availability from the default.
 
 Live header recon for #171, captured 2026-07-29 by posting one minimal turn straight at each upstream
 (Wisp's own header builders, not hand-rolled, so a rejected request couldn't fake a null result). Two
@@ -84,3 +87,4 @@ callers. Any fix has to be scoped to the OAuth path rather than deleting the id.
 - [[gotchas]] — index
 - [[codex-502-input-exceeds-context-window-is-the-providers-limit-not-the-bridge]]
 - [[anthropic-oauth-a-valid-token-still-429s-without-the-claude-code]] — the other reason to read response headers
+- [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]]

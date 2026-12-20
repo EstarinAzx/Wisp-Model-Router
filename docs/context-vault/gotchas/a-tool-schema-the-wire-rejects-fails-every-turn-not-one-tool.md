@@ -2,10 +2,15 @@
 type: gotcha
 project: wisp
 date: 2026-09-04
+updated: 2026-12-20
 tags: [context, gotcha, antigravity, schema, bridge]
 ---
 
 # A tool schema the wire rejects fails every turn, not one tool
+
+**Status:** partial [[2026-09-04-the-server-not-the-proto-says-which-schema-fields-are-required]] - Malformed declarations can still break every request. The missing-items case was repaired in 2.0.48.
+
+Two amplifiers below are historical. [2.1.0](../../../packages/tui/CHANGELOG.md) preserved Antigravity 400/401/403/404 statuses. [2.1.3](../../../packages/tui/CHANGELOG.md) added TUI-hosted Bridge file logging. Neither change makes arbitrary tool declarations valid.
 
 The tool list rides on **every** request, so one malformed declaration 400s the whole conversation —
 at every model on that Provider, forever, not just when the model reaches for that tool. It presents
@@ -47,6 +52,5 @@ Three traps around it:
 ## Related
 
 - [[gotchas]]
-- [[2026-09-04-the-server-not-the-proto-says-which-schema-fields-are-required]]
-- [[the-anthropic-door-does-not-use-the-executor-records]]
 - [[a-live-negative-on-this-wire-is-usually-the-fixture-or-the-model]]
+- [[2026-09-04-the-fable-cache-rebill-is-the-backend-classify-dont-chase]]

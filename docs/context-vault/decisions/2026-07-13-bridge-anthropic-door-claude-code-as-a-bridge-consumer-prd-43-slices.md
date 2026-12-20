@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-13
+previously_updated: 2026-07-13
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Bridge Anthropic door: Claude Code as a Bridge consumer (PRD #43, slices #44–#47)
+
+**Status:** partial [[2026-07-15-anthropic-door-must-honor-stream-false-model-validation]] - The Messages endpoint and shared authentication remain. Validation also needs JSON responses.
+
+Read the later decisions below for image hoisting, route order, effort, launcher UX and dual hosting. The original exclusions describe the first implementation.
 
 **Decision:** Reopen PRD #34's "non-OpenAI wire formats" exclusion: the **Bridge** gains a second front door
 speaking **Anthropic Messages** (`POST /v1/messages` SSE + `GET /v1/models`; `count_tokens` skipped — Claude
@@ -32,3 +37,9 @@ translator is built.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-23-the-bridge-an-outward-facing-local-openai-compatible-endpoint-prd-34]]
+- [[2026-07-18-vscode-panel-mirrors-tui-bridge-no-env-snippets]]
+- [[2026-07-14-door-vision-tool-result-images-hoist-into-the-turns-images]]
+- [[2026-07-13-bridge-routing-map-fixed-families-exact-aliases-no-patterns]]
+- [[2026-07-13-the-door-honors-claude-codes-effort-reverses-the-panel-effort-only]]
+- [[2026-07-14-both-faces-host-the-bridge-a-port-collision-fails-loud-63-pr-75]]

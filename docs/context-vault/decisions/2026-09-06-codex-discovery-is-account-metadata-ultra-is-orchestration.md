@@ -2,6 +2,7 @@
 type: decision
 project: wisp
 date: 2026-09-06
+updated: 2026-12-20
 tags: [context, codex, discovery, reasoning, release]
 ---
 
@@ -70,6 +71,16 @@ Official source references inspected: OpenAI Codex `codex-rs/codex-api/src/endpo
 ## Related
 
 - [[pick-up]]
-- [[active-work]]
 - [[an-upgraded-package-does-not-touch-the-process-already-running]]
 - [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
+- [[decisions]]
+- [[2026-07-28-codex-caps-fallback-tiers-picker-fix-ships-in-the-vsix]]
+- [[2026-07-13-oauth-model-lists-caps-go-live-from-models-dev]]
+- [[2026-07-13-the-door-honors-claude-codes-effort-reverses-the-panel-effort-only]]
+- [[2026-06-21-codex-effort-built-slice-24-scale-widened-to-include-xhigh]]
+- [[2026-06-19-codex-in-native-chat-slice-14-visible-streaming-on-real-caps-vision]]
+- [[2026-06-23-anthropic-max-effort-picker-mirrors-the-first-party-effort-slider-32]]
+- [[codex-caps-come-from-codexmodelcaps-not-models-dev-and-it-is-vision]]
+- [[effort-levels-are-not-one-ladder-xhigh-and-max-are-independent-per]]
+- [[2026-07-29-a-model-list-is-not-an-accepted-list-whitelist-the-probed-ids]]
+- [[2026-11-11-vscode-context-and-replay-boundaries]]

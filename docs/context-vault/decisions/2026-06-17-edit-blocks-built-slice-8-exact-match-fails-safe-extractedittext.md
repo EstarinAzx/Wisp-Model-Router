@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-17
+previously_updated: 2026-06-17
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -28,3 +29,5 @@ re-emit.
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-17-completion-removed-slice-5-lands-the-pivots-one-way-step]]
+- [[dont-make-the-inquire-edit-span-the-whole-file-the-model-mangles]]

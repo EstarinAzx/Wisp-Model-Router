@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-19
+previously_updated: 2026-06-19
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Codex in native chat (slice #14): visible + streaming, on real caps + vision
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Keep native streaming and required instructions. Read capabilities from the account, not a family table.
+
+The text-only stage also ended with #15. See the linked Codex tool-calling decision.
 
 **Decision:** Surface Codex on VS Code's native chat / Ctrl+I picker, streaming text through the Responses
 API. `keyed[codex] = codexAuth.isSignedIn()` advertises the row when signed in; a new **`codexStream`**
@@ -48,3 +53,5 @@ the one to revisit *with* #15 (once tools are forwarded it becomes fully honest)
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-19-codex-tool-calling-parity-slice-15-the-toolcalling-flag-is-now-honest]]
+- [[2026-11-11-vscode-context-and-replay-boundaries]]

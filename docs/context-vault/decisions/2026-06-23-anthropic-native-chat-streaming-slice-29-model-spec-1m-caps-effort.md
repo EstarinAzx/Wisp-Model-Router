@@ -1,11 +1,16 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-23
+previously_updated: 2026-06-23
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Anthropic native chat streaming (slice #29); model-spec 1M caps; effort deferred
+
+**Status:** partial [[2026-06-23-anthropic-tool-calling-parity-slice-30-the-toolcalling-flag-is-now]] - Native streaming remains. The text-only stage ended when tool handling shipped.
+
+The separate effort deferral ended with #31. See the linked adaptive thinking decision.
 
 **Decision:** Shipped Anthropic text streaming in the native chat / Ctrl+I picker. New pure cores in
 `catalog.ts` (TDD, `npm test` **170/170**): `buildAnthropicMessagesBody` (the one tested body builder —
@@ -44,3 +49,4 @@ until #30; don't add `thinking`/`effort` fields without the subscription-path pr
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-23-anthropic-thinking-effort-parity-slice-31-branch-feat-anthropic]]

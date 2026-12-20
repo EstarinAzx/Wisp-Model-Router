@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-23
+previously_updated: 2026-06-23
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Anthropic `max` effort + picker mirrors the first-party `/effort` slider (#32)
+
+**Status:** partial [[2026-09-06-codex-discovery-is-account-metadata-ultra-is-orchestration]] - Anthropic effort gates are separate. Codex no longer clamps max to xhigh unconditionally.
 
 **Decision:** Added the `max` level. Type = `EffortLevel = CodexEffort | 'max'` superset (not overloading
 `CodexEffort` — Codex's wire tops at `xhigh`). Wire clamp in `anthropicThinkingEffort`: `max→high` on non-max

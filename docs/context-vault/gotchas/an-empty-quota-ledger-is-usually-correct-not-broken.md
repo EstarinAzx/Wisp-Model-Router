@@ -2,10 +2,13 @@
 type: gotcha
 project: wisp
 date: 2026-07-30
+updated: 2026-12-20
 tags: [context, gotcha, statusline, quota]
 ---
 
 # An empty quota ledger is usually correct, not broken
+
+**Status:** partial [[2026-09-03-quota-ledger-fallback]] - A single metered Provider can leave no remembered rows. Unmetered turns no longer force eviction.
 
 `~/.wisp/status.json`'s `providers` map holds every Provider that reported utilization recently — **except
 the one serving the current turn**, which is deliberately evicted because it *is* the top-level snapshot
@@ -47,7 +50,5 @@ Two related traps in the same area:
 ## Related
 
 - [[gotchas]]
-- [[2026-07-30-a-quota-window-belongs-to-the-account-a-context-reading-to-the-conversation]]
 - [[status-json-is-global-so-it-cannot-observe-another-session]]
-- [[2026-07-30-the-statusline-finds-its-quota-by-provider-in-either-of-two-places]]
 - [[the-wisp-badge-runs-from-the-repo-checkout-not-the-plugin-cache]]

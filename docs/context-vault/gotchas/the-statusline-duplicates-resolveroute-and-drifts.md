@@ -2,10 +2,13 @@
 type: gotcha
 project: wisp
 date: 2026-08-05
+updated: 2026-12-20
 tags: [context, gotcha, statusline, routing]
 ---
 
 # The statusline duplicates resolveRoute — and it has drifted twice
+
+The earlier 20-check stage included the Alias examples `sol`, `grok` and `gemini`. The index records 5/10 failing against the build before `f565e94` and 4/10 against the build before the displacement fix. The 24-check account below followed the prefix correction.
 
 `plugins/slot/statusline/wisp-statusline.js` runs **out-of-process** under Claude Code's statusline hook. It cannot import `@wisp/core`, so it **re-implements** `resolveRoute` (`packages/core/src/routing.ts:60-91`) in plain JS. That duplicate is unit-invisible: vitest covers core only.
 
@@ -31,11 +34,6 @@ The real lookup order, which the copy must mirror: **provider-id → alias exact
 ## Related
 
 - [[gotchas]]
-- [[a-picked-alias-reaches-the-statusline-prefixed-claude-wisp]]
-- [[2026-08-05-a-duplicated-resolver-is-fixtured-with-what-its-caller-sends-not-what-its-source-names]]
-- [[the-wisp-badge-runs-from-the-repo-checkout-not-the-plugin-cache]]
 - [[an-empty-quota-ledger-is-usually-correct-not-broken]]
-- [[status-json-is-global-so-it-cannot-observe-another-session]]
-- [[2026-07-30-the-statusline-finds-its-quota-by-provider-in-either-of-two-places]]
-- [[verifying-a-fix-release-needs-the-previous-version-as-a-control]]
 - [[flows]]
+- [[2026-09-03-quota-ledger-fallback]]

@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-19
+previously_updated: 2026-07-19
+updated: 2026-12-20
 tags: [context, gotcha, bridge, cache, advisor]
 ---
 
 # buildAnthropicMessagesBody must not mutate caller rawContent
+
+**Status:** resolved - 2.0.22 copies replay blocks before marker placement. Preserve the regression guard against mutating caller content. See [[2026-07-19-advisor-cache-control-mutation-and-reviewer-frame]].
 
 `buildAnthropicMessagesBody` places #111 `cache_control` breakpoints by writing
 onto content-block objects. Thinking-passthrough turns carry a `rawContent`
@@ -28,6 +31,5 @@ markers regardless. Don't "simplify" that back to forwarding `parsed.turns`.
 ## Related
 
 - [[gotchas]]
-- [[2026-07-19-advisor-cache-control-mutation-and-reviewer-frame]]
 - [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
 - [[anthropic-cache-ttl-flip-busts-the-prefix-mid-session]]

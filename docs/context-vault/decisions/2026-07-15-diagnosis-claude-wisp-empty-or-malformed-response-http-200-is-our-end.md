@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-15
+previously_updated: 2026-07-15
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Diagnosis: claude-wisp "empty or malformed response (HTTP 200)" is our end (tickets #87/#88)
+
+The linked #87 and #88 fixes address this historical failure signature. A later empty envelope still needs its own diagnosis.
 
 **Decision:** The intermittent Claude Code error *"API returned an empty or malformed response
 (HTTP 200) — check for a proxy or gateway intercepting the request"* seen mid-session under
@@ -34,3 +37,4 @@ separate, smaller sub-issue to split off #87).
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-15-87-88-fix-landed-anthropicstream-guards-content-less-turns-streaming]]

@@ -1,11 +1,14 @@
 ---
 type: gotcha
 project: wisp
-updated: 2026-07-30
+previously_updated: 2026-07-30
+updated: 2026-12-20
 tags: [context, gotcha, statusline, bridge]
 ---
 
 # `~/.wisp/status.json` is global — you cannot use it to observe another session
+
+The ledger lookup fixed the displayed quota displacement. It did not turn a global snapshot into per-session evidence. A headerless turn can retain the active Provider’s last reading.
 
 **The trap.** `status.json` is **one file per machine**, overwritten after every bridged turn on the
 Anthropic door. If you are yourself running in a bridged Claude Code session, **your own turns overwrite it**
@@ -53,8 +56,6 @@ tooling, or a second face. Tracked as an open question in [[active-work]], delib
 ## Related
 
 - [[gotchas]]
-- [[cc-transcript-rows-are-blocks-not-messages]]
 - [[2026-07-29-quota-is-a-side-channel-not-a-bridge-stream-event]]
-- [[2026-07-30-the-statusline-finds-its-quota-by-provider-in-either-of-two-places]]
 - [[the-statusline-duplicates-resolveroute-and-drifts]]
-- [[active-work]]
+- [[2026-09-03-quota-ledger-fallback]]

@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-29
+previously_updated: 2026-07-29
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Retry wraps priming, not the error answer — and the two cooldown channels are separate maps — SHIPPED `89f94c5` (#168)
+
+**Status:** partial [[2026-11-21-antigravity-retry-boundary]] - Keep the priming boundary and separate clocks. Antigravity has model-specific limits.
 
 **Decision.** The Bridge retries a failed turn only where **nothing was delivered**, and cools a
 repeatedly-failing Provider on a **second, short channel** kept physically apart from the #161
@@ -90,9 +93,7 @@ upstream attempts before its 502. Still 502 — slower, not different.
 ## Related
 
 - [[decisions]]
-- [[2026-07-29-two-doors-share-the-error-answer-not-the-request]]
 - [[2026-07-29-codex-failures-classified-unmatched-stays-502]]
 - [[2026-07-29-cliproxyapi-harvest-scoped-minimum-record-usage-first]]
 - [[2026-07-23-usage-limit-cooldown-family-fallback-only]]
-- [[a-door-commits-its-200-head-before-the-upstream-request-has-run]]
 - [[readablestream-error-discards-the-queued-chunks]]

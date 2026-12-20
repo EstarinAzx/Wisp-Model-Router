@@ -2,6 +2,7 @@
 type: decision
 project: wisp
 date: 2026-07-21
+updated: 2026-12-20
 tags: [context, decision, anthropic, oauth, fingerprint]
 ---
 
@@ -44,3 +45,4 @@ wisp's 1h TTL demonstrably works without the beta flag.
 
 - [[oauth-recon]]
 - [[2026-07-21-positioned-mid-conversation-system-matters]]
+- [[decisions]]

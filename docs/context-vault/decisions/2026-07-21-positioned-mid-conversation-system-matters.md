@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-21
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Positioned mid-conversation system matters — hoisting is a cache amplifier
+
+The observed rate was about ten times the native fallback rate. For the separate top-level volatile tail, #363 in [2.0.47](../../../packages/tui/CHANGELOG.md) uses a trailing system turn only on supporting models. Keep the array fallback on other models.
 
 **Decision:** Mid-conversation `role:system` turns must keep their chronological
 position through the Anthropic door. The #46 deferral ("mid-conversation system
@@ -32,3 +35,4 @@ semantics change. The fix itself is a normal slice (revertible PR).
 - [[decisions]]
 - [[2026-07-20-system-split-at-client-marker]]
 - [[2026-07-16-anthropic-cache-breakpoints-are-wisp-placed]]
+- [[2026-09-03-the-volatile-tail-must-sit-behind-every-message-breakpoint]]

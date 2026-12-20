@@ -1,7 +1,8 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-14
+previously_updated: 2026-07-14
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
@@ -26,3 +27,8 @@ the user-scope-only seed rule is one-way (security).
 ## Related
 
 - [[decisions]] — index
+- [[2026-06-24-bridge-38-built-panel-control-generated-secret-copilot-env-injection]]
+- [[2026-06-18-codex-provider-supersede-the-no-oauth-adr-subscription-backed]]
+- [[config-writes-must-target-the-defining-scope-not-always-global]]
+- [[seteffort-and-any-globalstate-write-fires-no-config-event-re-push-the]]
+- [[2026-07-29-never-overwrite-a-store-we-could-not-parse]]

@@ -2,10 +2,13 @@
 type: decision
 project: wisp
 date: 2026-07-21
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Advisor usage surfaces as openclaude-style usage.iterations (#143)
+
+The original index dates the live-verified #143 accounting change to 2.0.28.
 
 **Decision.** The Anthropic door reports advisor reviewer cost via
 `usage.iterations` on the closing usage frame (streaming `message_delta` +

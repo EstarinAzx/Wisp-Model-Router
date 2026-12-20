@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-06-22
+previously_updated: 2026-06-22
+updated: 2026-12-20
 tags: [context, decisions]
 ---
 
 # Anthropic OAuth Provider (PRD #27): scope, architecture, accepted risk
+
+**Status:** partial [[2026-07-14-oauth-managers-live-in-core-active-signed-in-61-pr-73]] - Keep Anthropic OAuth and its accepted risks. Both hosts now use the core manager and shared store.
 
 **Decision:** Add a third **Provider kind**, the **Anthropic Provider** (`kind:'anthropic-oauth'`) — a
 built-in Provider credentialed by **signing in** to a Claude.ai (Pro/Max) subscription over OAuth, running
@@ -50,3 +53,4 @@ deferred registry refactor stays open for the xAI PRD.
 ## Related
 
 - [[decisions]] — index
+- [[2026-07-15-grok-xai-oauth-provider-shipped-live-verified]]

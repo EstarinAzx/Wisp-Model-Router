@@ -1,11 +1,14 @@
 ---
 type: decision
 project: wisp
-updated: 2026-07-17
+previously_updated: 2026-07-17
+updated: 2026-12-20
 tags: [context, decision]
 ---
 
 # Slot skill: lease file + explicit restore, no hook (#110)
+
+**Status:** partial [[2026-07-18-slot-parallel-per-family-leases]] - Capture before mutation and restore explicitly. Independent families replaced the single lease.
 
 **Decision.** The personal Slot skill (`~/.claude/skills/slot/`) uses a durable lease file
 (`C:/Users/S.D/.claude/slot/lease.json`, absolute path) written before any routing mutation,
@@ -29,4 +32,4 @@ lease) after a live run burned minutes hunting the checkout and wrote its lease 
 ## Related
 
 - [[decisions]] — index
-- [[2026-07-16-routing-cli-plus-slot-skill-not-mcp]]
+- [[2026-07-20-row-based-routing-snapshots-cli]]
